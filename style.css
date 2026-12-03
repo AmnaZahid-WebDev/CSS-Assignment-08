@@ -773,8 +773,6 @@ img {
     background: var(--secondary);
 }
 
-
-
 /* SERVICES SECTION */
 
 .services-section {
@@ -1940,8 +1938,6 @@ input[name="testimonial"] {
     padding-right: 10px;
 }
 
-
-
 /* CTA SECTION */
 
 .cta-section {
@@ -2373,17 +2369,13 @@ input[name="testimonial"] {
 }
 
 
-
-/* =================================
-   FOOTER SECTION
-================================= */
+/* FOOTER SECTION */
 
 .footer {
     width: 100%;
     background-color: #241B20;
     color: var(--white);
 }
-
 
 /* EMERGENCY BAR */
 
@@ -2460,7 +2452,6 @@ input[name="testimonial"] {
     color: var(--white);
 }
 
-
 /* HEARTBEAT LINE */
 
 .heartbeat-line {
@@ -2481,7 +2472,6 @@ input[name="testimonial"] {
     stroke-width: 1.2;
 }
 
-
 /* FOOTER MAIN */
 
 .footer-main {
@@ -2493,7 +2483,6 @@ input[name="testimonial"] {
     gap: 100px;
     align-items: start;
 }
-
 
 /* FOOTER LOGO */
 
@@ -2740,7 +2729,6 @@ input[name="testimonial"] {
     gap: 7px;
 }
 
-
 /* FOOTER BOTTOM */
 
 .footer-bottom {
@@ -2772,9 +2760,7 @@ input[name="testimonial"] {
 }
 
 
-/* =================================
-   FOOTER LINKS SECTION
-================================= */
+/* FOOTER LINKS SECTION */
 
 .footer-links-section {
     width: 100%;
@@ -2953,8 +2939,6 @@ input[name="testimonial"] {
     margin-bottom: 4px;
 }
 
-
-
 /* FINAL FOOTER SECTION */
 
 .footer-extra {
@@ -3003,7 +2987,6 @@ input[name="testimonial"] {
 
 /* GALLERY SECTION */
 
-
 .footer-gallery {
     width: 95%;
     margin: 0 auto;
@@ -3034,7 +3017,6 @@ input[name="testimonial"] {
 .gallery-item:hover img {
     transform: scale(1.08);
 }
-
 
 /* AWARDS AND ARTICLES */
 
@@ -3077,7 +3059,6 @@ input[name="testimonial"] {
     transform: translateY(-3px);
 }
 
-
 /* AWARD ICONS */
 
 .award-icon {
@@ -3090,7 +3071,6 @@ input[name="testimonial"] {
     border-radius: 8px;
     font-size: 17px;
 }
-
 
 .gold-icon {
     background-color: rgba(214, 170, 53, 0.16);
@@ -3186,12 +3166,6 @@ input[name="testimonial"] {
     font-size: 9px;
     margin-right: 4px;
 }
-
-
-
-
-
-
 
 /* COPYRIGHT BOTTOM SECTION */
 
@@ -3360,115 +3334,11 @@ input[name="testimonial"] {
 }
 
 
-/* =====================================
-   RESPONSIVE DESIGN - TABLET
-===================================== */
-
-@media (max-width: 1024px) {
-
-    .container {
-        width: 90%;
-    }
-
-    /* HERO */
-    .hero-container {
-        gap: 30px;
-    }
-
-    .hero-content {
-        width: 55%;
-    }
-
-    .hero-content h1 {
-        font-size: 40px;
-    }
-
-    .hero-image {
-        width: 42%;
-    }
-
-    /* DOCTOR */
-    .doctor-container {
-        gap: 35px;
-    }
-
-    .doctor-frame {
-        width: 260px;
-    }
-
-    /* GRIDS */
-    .services-container,
-    .departments-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .process-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .process-container::before {
-        display: none;
-    }
-
-    .stats-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .blog-container {
-        width: 90%;
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    /* TESTIMONIALS */
-    .testimonial-card {
-        flex: 0 0 calc((100% - 25px) / 2);
-    }
-
-    #slide2:checked ~ .testimonial-wrapper .testimonial-container {
-        transform: translateX(calc(-50% - 12.5px));
-    }
-
-    #slide3:checked ~ .testimonial-wrapper .testimonial-container {
-        transform: translateX(calc(-100% - 25px));
-    }
-
-    #slide4:checked ~ .testimonial-wrapper .testimonial-container {
-        transform: translateX(calc(-150% - 37.5px));
-    }
-
-    /* FOOTER */
-    .footer-main {
-        gap: 40px;
-    }
-
-    .footer-links-section {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 25px;
-    }
-
-    .footer-information {
-        gap: 18px;
-    }
-
-    .award-card {
-        padding: 12px;
-        gap: 9px;
-    }
-
-}
-
-
-/* =====================================
-   RESPONSIVE DESIGN - MOBILE
-===================================== */
+/* RESPONSIVE DESIGN - MOBILE */
 
 @media (max-width: 767px) {
 
-    /* GENERAL */
+/* GENERAL */
     .container {
         width: 90%;
         max-width: 100%;
@@ -3478,7 +3348,7 @@ input[name="testimonial"] {
         overflow: hidden;
     }
 
-    /* TOP BAR */
+/* TOP BAR */
     .top-bar {
         padding: 10px 0;
     }
@@ -3502,7 +3372,7 @@ input[name="testimonial"] {
         font-size: 10px;
     }
 
-    /* NAVBAR */
+/* NAVBAR */
     .navbar {
         padding: 15px 0;
     }
@@ -3528,7 +3398,7 @@ input[name="testimonial"] {
         padding: 10px 17px;
     }
 
-    /* HERO */
+/* HERO */
     .hero {
         padding: 55px 0 65px;
         min-height: auto;
@@ -3609,7 +3479,7 @@ input[name="testimonial"] {
         display: none;
     }
 
-    /* EMERGENCY BAR */
+/* EMERGENCY BAR */
     .emergency-bar .container {
         flex-direction: column;
         gap: 15px;
@@ -3621,7 +3491,7 @@ input[name="testimonial"] {
         flex-wrap: wrap;
     }
 
-    /* APPOINTMENT */
+/* APPOINTMENT */
     .appointment-section {
         padding: 45px 0;
     }
@@ -3640,7 +3510,7 @@ input[name="testimonial"] {
         gap: 14px;
     }
 
-    /* DOCTOR */
+/* DOCTOR */
     .doctor-section {
         padding: 50px 0;
     }
@@ -3681,7 +3551,7 @@ input[name="testimonial"] {
         right: 0;
     }
 
-    /* SECTION HEADINGS */
+/* SECTION HEADINGS */
     .services-heading h2,
     .process-heading h2,
     .departments-heading h2,
@@ -3692,7 +3562,7 @@ input[name="testimonial"] {
         font-size: 27px;
     }
 
-    /* SERVICES */
+ /* SERVICES */
     .services-section,
     .process-section,
     .departments-section,
@@ -3720,7 +3590,7 @@ input[name="testimonial"] {
         padding: 22px;
     }
 
-    /* WHY CHOOSE US */
+/* WHY CHOOSE US */
     .why-choose {
         padding: 50px 0;
     }
@@ -3734,7 +3604,7 @@ input[name="testimonial"] {
         gap: 15px;
     }
 
-    /* STATS */
+/* STATS */
     .stats-container {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -3751,7 +3621,7 @@ input[name="testimonial"] {
         font-size: 11px;
     }
 
-    /* TESTIMONIAL SLIDER */
+/* TESTIMONIAL SLIDER */
     .testimonial-card {
         flex: 0 0 100%;
         padding: 22px;
@@ -3769,7 +3639,7 @@ input[name="testimonial"] {
         transform: translateX(calc(-300% - 75px));
     }
 
-    /* BLOG */
+/* BLOG */
     .blog-section {
         padding: 50px 0;
     }
@@ -3780,7 +3650,7 @@ input[name="testimonial"] {
         gap: 20px;
     }
 
-    /* FAQ */
+/* FAQ */
     .faq-container {
         padding: 12px 16px;
     }
@@ -3793,7 +3663,7 @@ input[name="testimonial"] {
         font-size: 13px;
     }
 
-    /* CTA */
+/* CTA */
     .cta-section {
         min-height: auto;
         padding: 55px 18px;
@@ -3804,7 +3674,7 @@ input[name="testimonial"] {
         line-height: 1.3;
     }
 
-    /* NEWSLETTER */
+/* NEWSLETTER */
     .newsletter-section {
         padding: 45px 15px;
     }
@@ -3830,7 +3700,7 @@ input[name="testimonial"] {
         justify-content: center;
     }
 
-    /* CONTACT */
+/* CONTACT */
     .contact-section {
         padding: 50px 15px;
     }
@@ -3849,7 +3719,7 @@ input[name="testimonial"] {
         white-space: normal;
     }
 
-    /* FOOTER EMERGENCY */
+/* FOOTER EMERGENCY */
     .emergency-bar {
         flex-direction: column;
         gap: 18px;
@@ -3875,7 +3745,7 @@ input[name="testimonial"] {
         width: 100%;
     }
 
-    /* FOOTER MAIN */
+/* FOOTER MAIN */
     .footer-main {
         grid-template-columns: 1fr;
         gap: 30px;
@@ -3907,7 +3777,7 @@ input[name="testimonial"] {
         white-space: normal;
     }
 
-    /* FINAL FOOTER */
+/* FINAL FOOTER */
     .footer-extra {
         padding: 35px 15px 25px;
     }
@@ -3972,10 +3842,7 @@ input[name="testimonial"] {
 
 }
 
-
-/* =====================================
-   SMALL MOBILE SCREENS
-===================================== */
+/* SMALL MOBILE */
 
 @media (max-width: 480px) {
 
